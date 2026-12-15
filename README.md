@@ -1,14 +1,15 @@
-# Markdown, VS Code e analisi del caso di studio
+# UML Lab — Gestione Biblioteca Scolastica
 
-Repository realizzato per l'esercitazione di **TPSI (4E)** dedicata all'utilizzo di Markdown, Visual Studio Code e GitHub per la redazione della documentazione tecnica di progetto.
+Repository dedicato alle esercitazioni di **UML Lab** con **Markdown** e **Mermaid**.
 
-## Struttura del repository
+## Contenuto del repository
 
-- `README.md` — Panoramica generale del progetto e indice della documentazione.
-- [documentazione-progetto.md](./documentazione-progetto.md) — Analisi dettagliata del caso di studio.
+- [`documentazione-progetto.md`](./documentazione-progetto.md): analisi del dominio, requisiti funzionali/non funzionali e diagrammi UML del progetto.
 
-## Strumenti utilizzati
+## Avanzamento delle esercitazioni
 
-- **Visual Studio Code** — Editor di codice con anteprima Markdown integrata.
-- **Markdown** — Linguaggio di markup leggero per la documentazione tecnica.
-- **Git / GitHub** — Controllo di versione e hosting pubblico del repository.
+- [x] **Lezione 1:** Analisi del dominio, requisiti e setup repository
+- [ ] **Lezione 2:** Diagramma dei casi d'uso
+- [ ] **Lezione 3:** Diagramma delle classi
+- [ ] **Lezione 4:** Diagramma di sequenza
+- [ ] **Lezione 5:** Diagrammi di componente e deployment
