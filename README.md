@@ -9,7 +9,7 @@ Repository dedicato alle esercitazioni di **UML Lab** con **Markdown** e **Merma
 ## Avanzamento delle esercitazioni
 
 - [x] **Lezione 1:** Analisi del dominio, requisiti e setup repository
-- [ ] **Lezione 2:** Diagramma dei casi d'uso
+- [x] **Lezione 2:** Diagramma dei casi d'uso
 - [ ] **Lezione 3:** Diagramma delle classi
 - [ ] **Lezione 4:** Diagramma di sequenza
 - [ ] **Lezione 5:** Diagrammi di componente e deployment
