@@ -1,49 +1,59 @@
-# Documentazione di Progetto – Analisi del Caso di Studio
+# Documentazione del Progetto: Gestione Biblioteca Scolastica
 
-## 1. Panoramica e Obiettivi
+> **Come compilare questo template:** inserisci solo `{{DA COMPILARE: Nome e Cognome}}` e `{{DA COMPILARE: Classe}}`. Il resto del documento è già impostato come base per le prossime esercitazioni.
 
-- **Contesto:** Redazione della documentazione tecnica per il caso di studio assegnato nell'ambito del corso 4E TPSI.
-- **Obiettivi funzionali:**
-  - Strutturare in modo chiaro e leggibile l'analisi del caso di studio tramite sintassi Markdown.
-  - Organizzare i requisiti, l'architettura e il flusso di lavoro del progetto.
-- **Obiettivi non funzionali:**
-  - Garantire la tracciabilità delle modifiche mediante controllo di versione su GitHub.
-  - Assicurare la portabilità e la consultazione pubblica del repository.
+**Autore:** Nicolò Malacarne
+**Classe:** 4E
+**Stato avanzamento:** Lezione 1 — Analisi iniziale
 
-## 2. Analisi dei Requisiti
+---
 
-- [x] Creazione del repository pubblico su GitHub.
-- [x] Realizzazione del file `README.md` nella root del progetto.
-- [x] Realizzazione del file `documentazione-progetto.md` con la documentazione strutturata.
-- [ ] Eventuali integrazioni specifiche richieste dal caso di studio.
+## 1. Descrizione del Dominio e Obiettivi
 
-## 3. Architettura e Tecnologie
+Il sistema supporta la gestione di base di una biblioteca scolastica: consultazione del catalogo, gestione degli utenti (studenti e docenti) e registrazione di prestiti e restituzioni.
 
-| Componente | Tecnologia | Descrizione |
+- **Contesto:** Gestione del catalogo, degli utenti e dei prestiti nella biblioteca scolastica.
+- **Obiettivo principale:** Permettere la ricerca delle risorse e la registrazione/restituzione dei prestiti.
+
+---
+
+## 2. Requisiti del Sistema
+
+### 2.1 Requisiti Funzionali (RF)
+
+| ID | Requisito | Priorità |
 | :--- | :--- | :--- |
-| Editor | Visual Studio Code | Scrittura e anteprima live dei file Markdown |
-| Documentazione | Markdown (`.md`) | Formattazione strutturata e portabile |
-| Versioning | Git & GitHub | Gestione delle revisioni e condivisione pubblica |
+| RF-01 | Ricercare una risorsa per titolo, autore o codice | Alta |
+| RF-02 | Registrare un prestito verificando la disponibilità | Alta |
+| RF-03 | Registrare la restituzione e aggiornare la disponibilità | Media |
 
-## 4. Flusso di Lavoro
+### 2.2 Requisiti Non Funzionali (RNF)
 
-```mermaid
-flowchart LR
-    A[Analisi traccia] --> B[Stesura in VS Code]
-    B --> C[Verifica anteprima Markdown]
-    C --> D[Commit e Push su GitHub]
-```
+| ID | Categoria | Requisito |
+| :--- | :--- | :--- |
+| RNF-01 | Usabilità | Interfaccia semplice e rapida da consultare |
+| RNF-02 | Affidabilità | Coerenza dei dati sui prestiti attivi e sulle copie disponibili |
 
-Principali comandi Git per la gestione locale:
+---
 
-```bash
-git clone <URL_REPOSITORY>
-git add README.md documentazione-progetto.md
-git commit -m "Aggiungi documentazione del progetto"
-git push origin main
-```
+## 3. Diagramma dei Casi d'Uso
 
-## 5. Note e Sviluppi Futuri
+*(Da completare nella Lezione 2 con Mermaid)*
 
-- Aggiornare le sezioni con eventuali dettagli specifici richiesti dalla traccia del caso di studio.
-- Estendere la documentazione con diagrammi aggiuntivi o collegamenti alle risorse di riferimento.
+---
+
+## 4. Diagramma delle Classi
+
+*(Da completare nella Lezione 3 con Mermaid)*
+
+---
+
+## 5. Diagramma di Sequenza
+
+*(Da completare nella Lezione 4 con Mermaid)*
+
+---
+
+## 6. Diagrammi di Componente e Deployment
+
+*(Da completare nella Lezione 5 con Mermaid)*
